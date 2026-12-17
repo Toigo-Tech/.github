@@ -14,20 +14,9 @@ A **Toigo Tech** projeta e constrói sistemas próprios e soluções sob medida 
 | **Aplicações sob medida** | Sistemas alinhados ao processo de negócio, com arquitetura sustentável |
 | **Evolução e manutenção** | Performance, segurança e suporte contínuo ao que já está em produção |
 
-## Produtos
-
-### [T-Health](https://toigotech.com)
-Hub de ferramentas profissionais com conta única, planos flexíveis e limites por ferramenta.
-
-### [StopWise](https://stopwise.toigotech.com/)
-App de roteirização com navegação externa (Waze / Google Maps) — importação de paradas, execução de rotas e histórico.
-
-### [BidWise](https://bidwise.toigotech.com)
-Licitações públicas (PNCP) ordenadas para o perfil da empresa — nota de encaixe, ranking de oportunidades e digest de editais.
-
 ## Stack
 
-`TypeScript` · `NestJS` · `Next.js` · `React` · `React Native` · `Expo` · `PostgreSQL` · `Flutter` · `Python` · `Go`
+`TypeScript` · `NestJS` · `React` · `React Native` · `Expo` · `PostgreSQL` · `Python` · `Go`
 
 ## Contato
 
